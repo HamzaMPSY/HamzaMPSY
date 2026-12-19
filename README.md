@@ -1,18 +1,23 @@
 # Hamza El Makrini
 
-I build software for geospatial data, mostly in Python and SQL. I work with satellite imagery, raster data cubes, and the query engines that read them. One question I keep coming back to is how to pull a week of observations for one small area out of a collection that spans years.
+I’m a geospatial data engineer. I work mostly in Python and SQL, building tools for people who use satellite imagery and other spatial data. I’m especially interested in how places change over time and how to explore those changes without reading an entire archive.
 
-## Systems I’ve helped build
+## What I’ve helped build
 
-**Nimbus** turns Sentinel-2 scenes into weekly mosaics. When several scenes cover the same ground, it favors clearer observations and keeps a record of the scenes behind the mosaic. That matters when you see a change between two weeks and want to check the imagery behind it.
-
-**STAY** is a Python query engine for data that varies across space and time. It uses catalogs and indexes to find the Zarr chunks that cover a requested area and date range. An application can use the results as values for analysis or as a map.
-
-**JJAM** is the query language we built for STAY. It lets you express a spatial question in terms of pixels and datasets. For example, you can select pixels with a vegetation index above a threshold and filter them further using values from a second raster. The engine handles aligning the two grids.
+- **Satellite imagery pipelines** that combine observations from different days into a clearer picture of an area, so it’s easier to compare one week with the next.
+- **A spatial query engine** that reads just the part of a dataset needed for a particular place and time.
+- **A query language for raster data** that lets people ask questions across layers, like finding places where both vegetation and soil conditions meet their criteria.
 
 ## Selected open-source contributions
 
-- **Overture Maps** merged my change to clip downloads to a city or region using its division ID. Roads that cross the boundary are cut at the edge. [Overture Maps Python CLI #202](https://github.com/OvertureMaps/overturemaps-py/pull/202)
-- **GeoParquet and Iceberg.** I benchmarked a spatial query on a million sorted points. Preserving input order when writing Iceberg files let DuckDB find the same 256 features while reading about 2 MB instead of 9–12 MB. [geoparquet-io #1510](https://github.com/geoparquet/geoparquet-io/pull/1510)
-- **Copernicus Data Space.** I proposed a relative-orbit filter for Sentinel-1 burst searches so repeat observations can be selected from the same orbital track. [CDSE utilities #17](https://github.com/eu-cdse/utilities/pull/17)
-- **PgSTAC.** I worked on a bug where a search could skip a partition containing a matching STAC item because its recorded bounds were stale. [PgSTAC #477](https://github.com/stac-utils/pgstac/pull/477)
+- Added boundary clipping to a map download tool so roads and other features stop at the edge of the requested region. [Merged into Overture Maps](https://github.com/OvertureMaps/overturemaps-py/pull/202)
+- Benchmarked how the order of features on disk affects the amount of data a spatial query has to read. [GeoParquet and Iceberg](https://github.com/geoparquet/geoparquet-io/pull/1510)
+- Proposed a way to find repeat satellite observations from the same orbital track. [Copernicus Data Space](https://github.com/eu-cdse/utilities/pull/17)
+- Worked on a fix for spatial searches that could miss matching items when a catalog’s recorded bounds were out of date. [PgSTAC](https://github.com/stac-utils/pgstac/pull/477)
+
+## GitHub stats
+
+![GitHub activity totals](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HamzaMPSY&theme=github_dark)
+![Most-used languages by repository count](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HamzaMPSY&theme=github_dark)
+
+![Weekly GitHub contribution streak](https://streak-stats.demolab.com/?user=HamzaMPSY&theme=github-dark-blue&mode=weekly)
