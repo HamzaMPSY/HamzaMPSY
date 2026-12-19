@@ -1,41 +1,23 @@
-### <p align="center"> ✨  Hello there  ✨ </p>
+# Hamza El Makrini
 
-<p align="center">Data Engineer with broad-ranging experience improving business and operational processes by leveraging data.
-Disciplined and versatile, with a solid knowledge in machine learning and deep learning modeling, highly skilled in creating and
-maintaining scalable data pipelines. Inquisitive learner, problem solver with great attention to details.</p> 
+I’m a geospatial data engineer. I work mostly in Python and SQL, building tools for people who use satellite imagery and other spatial data. I’m especially interested in how places change over time and how to explore those changes without reading an entire archive.
 
----
+## What I’ve helped build
 
-### <p align="center"> :hammer_and_wrench: Languages & Tools I use : </p>
-  <div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="python" alt="python" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" title="Bash" alt="Bash" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/apacheairflow/apacheairflow-original.svg" title="Apache Airflow" alt="Apache Airflow" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/apachekafka/apachekafka-original.svg" title="Apache Kafka" alt="Apache Kafka" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/apachespark/apachespark-original.svg" title="Apache Spark" alt="Apache Spark" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/hadoop/hadoop-original.svg" title="Apache Hadoop" alt="Apache Hadoop" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg" title="GCP" alt="GCP" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="git" alt="git" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original.svg" title="Terraform" alt="Terraform" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="vscode" alt="vscode" width="40" height="40"/>&nbsp;
-  </div>
- 
----
+- **Satellite imagery pipelines** that combine observations from different days into a clearer picture of an area, so it’s easier to compare one week with the next.
+- **A spatial query engine** that reads just the part of a dataset needed for a particular place and time.
+- **A query language for raster data** that lets people ask questions across layers, like finding places where both vegetation and soil conditions meet their criteria.
 
-### <p align="center"> &#x1f4c8; My Stats </p>
-<div align="center">
-  <img height="201" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=HamzaMPSY&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=8&layout=compact&hide=kotlin,html,tex,css,hack,HCL,Objective-C"/>
-  <img Height="201" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/?username=HamzaMPSY&show_icons=true&line_height=30&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21"/>
+## Selected open-source contributions
 
-</div>
+- Added boundary clipping to a map download tool so roads and other features stop at the edge of the requested region. [Merged into Overture Maps](https://github.com/OvertureMaps/overturemaps-py/pull/202)
+- Benchmarked how the order of features on disk affects the amount of data a spatial query has to read. [GeoParquet and Iceberg](https://github.com/geoparquet/geoparquet-io/pull/1510)
+- Proposed a way to find repeat satellite observations from the same orbital track. [Copernicus Data Space](https://github.com/eu-cdse/utilities/pull/17)
+- Worked on a fix for spatial searches that could miss matching items when a catalog’s recorded bounds were out of date. [PgSTAC](https://github.com/stac-utils/pgstac/pull/477)
 
-  <div align="center">
-    <img width="560" style="object-fit: stretch;" src="https://streak-stats.demolab.com?user=HamzaMPSY&theme=dracula&date_format=M%20j%5B%2C%20Y%5D&mode=weekly"/>
-  </div>
-  <div align="center">
-    <img width="800" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HamzaMPSY&theme=dracula">
-  </div>
+## GitHub stats
+
+![GitHub activity totals](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=HamzaMPSY&theme=github_dark)
+![Most-used languages by repository count](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HamzaMPSY&theme=github_dark)
+
+![Weekly GitHub contribution streak](https://streak-stats.demolab.com/?user=HamzaMPSY&theme=github-dark-blue&mode=weekly)
