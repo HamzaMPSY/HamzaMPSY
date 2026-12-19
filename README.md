@@ -1,41 +1,19 @@
-### <p align="center"> ✨  Hello there  ✨ </p>
+# Hamza El Makrini
 
-<p align="center">Data Engineer with broad-ranging experience improving business and operational processes by leveraging data.
-Disciplined and versatile, with a solid knowledge in machine learning and deep learning modeling, highly skilled in creating and
-maintaining scalable data pipelines. Inquisitive learner, problem solver with great attention to details.</p> 
+I’m a data engineer in Casablanca, Morocco. I build streaming pipelines with Python, SQL, Kafka, and Spark. Lately I’ve been spending more time on maps, especially on how to read just enough data to answer a question about one street or one city.
 
----
+[![Map of Casablanca, الدار البيضاء, showing the street grid and port on Morocco’s Atlantic coast](assets/casablanca.png)](https://www.openstreetmap.org/#map=13/33.594/-7.619)
 
-### <p align="center"> :hammer_and_wrench: Languages & Tools I use : </p>
-  <div align="center">
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="python" alt="python" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/c/c-original.svg" title="C" alt="C" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" title="Bash" alt="Bash" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/apacheairflow/apacheairflow-original.svg" title="Apache Airflow" alt="Apache Airflow" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/apachekafka/apachekafka-original.svg" title="Apache Kafka" alt="Apache Kafka" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/apachespark/apachespark-original.svg" title="Apache Spark" alt="Apache Spark" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/hadoop/hadoop-original.svg" title="Apache Hadoop" alt="Apache Hadoop" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg" title="GCP" alt="GCP" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="git" alt="git" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original.svg" title="Terraform" alt="Terraform" width="40" height="40"/>&nbsp;
-    <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="vscode" alt="vscode" width="40" height="40"/>&nbsp;
-  </div>
- 
----
+<sub>Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [OpenFreeMap](https://openfreemap.org/) · © [OpenMapTiles](https://openmaptiles.org/)</sub>
 
-### <p align="center"> &#x1f4c8; My Stats </p>
-<div align="center">
-  <img height="201" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=HamzaMPSY&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21&langs_count=8&layout=compact&hide=kotlin,html,tex,css,hack,HCL,Objective-C"/>
-  <img Height="201" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/?username=HamzaMPSY&show_icons=true&line_height=30&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21"/>
+## Geospatial open source
 
-</div>
+**Overture Maps.** I added `--within` to the Python CLI so you can download features inside a city or region using its division ID. A road that crosses the boundary gets clipped at the edge. [Merged pull request](https://github.com/OvertureMaps/overturemaps-py/pull/202)
 
-  <div align="center">
-    <img width="560" style="object-fit: stretch;" src="https://streak-stats.demolab.com?user=HamzaMPSY&theme=dracula&date_format=M%20j%5B%2C%20Y%5D&mode=weekly"/>
-  </div>
-  <div align="center">
-    <img width="800" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=HamzaMPSY&theme=dracula">
-  </div>
+**GeoParquet and Apache Iceberg.** I tested how file layout affects a small spatial query on a million sorted points. Keeping adjacent rows together let DuckDB return the same 256 features while reading about 2 MB, down from 9–12 MB. The write took longer, so I proposed it as an option. [Benchmark and pull request](https://github.com/geoparquet/geoparquet-io/pull/1510)
+
+## A few things I’ve built
+
+- **A streaming pipeline you can break on purpose.** In OmniCare CDC, Debezium sends database changes through Kafka to a Python transformer and Cassandra. A test injects an invalid payment and checks that it ends up in quarantine before it reaches the dashboard. [OmniCare CDC](https://github.com/HamzaMPSY/OmniCare-CDC)
+- **A warehouse for headphone rankings.** I used Airflow to load Crinacle’s rankings into BigQuery and dbt to compare brands by rating and value. Terraform provisions the dataset behind the Metabase dashboard. [Headphone data pipeline](https://github.com/HamzaMPSY/Crincale-pipeline-gcp)
+- **A face generator with sliders.** I trained a GAN on CelebA with PyTorch and built a PyQt app to explore it. Moving the sliders changes the input vector and lets you see what the model learned. [Face Generator](https://github.com/HamzaMPSY/FaceGenerator)
